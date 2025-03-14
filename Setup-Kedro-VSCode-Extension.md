@@ -33,12 +33,16 @@
 - Restart the extension or VSCode window by pressing `Shift + Cmd + P`, typing ‘Developer: Reload Window,’ and hitting Enter.
 - If you are using the Kedro extension for the first time, note that it will only activate when you open a `.yml` or `.py` file in the editor.
 
+
 ### Check:
 
 - To check if the Kedro extension is running properly, navigate to `Output` and select `Kedro` from the drop-down menu.
 - It may provide hints and report errors. If errors appear, press `Cmd + Shift + P` to open the VSCode command palette and search for Kedro: Restart Server.
 - If there are no errors, open a `pipeline.py` file from your Kedro project and hover over any input or output values to see their details.
 - <img width="600" alt="Screenshot 2024-09-20 at 10 01 16 a m" src="https://github.com/user-attachments/assets/4b286386-8202-4e75-a488-87f626a4c3ec">
+
+### Walkthrough
+- ![vsc-walkt](https://github.com/user-attachments/assets/01582013-091a-440a-ba48-a7c91baf320d)
 
 
 ### Visualize:
